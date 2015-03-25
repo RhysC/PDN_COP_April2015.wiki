@@ -3,3 +3,4 @@
 
 **You are solving the wrong problem**
 - the problem is not "we dont have enough code" or "how clever is Developer X?"
+- It's also not "our boss has too much money, let's spend it"
