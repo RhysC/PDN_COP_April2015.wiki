@@ -3,7 +3,10 @@ Layered code, DI, "SOA", testability, ORMs, 3rd normal form, SEH, Logging
 
 
 
-**But wait there's more!!**
-N-Tier anyone?
-Authentication managed in your application... in the enterprise?
+## But wait there's more!! 
+
+Architectures: N-Tier anyone?  
+Authentication managed in your application... in the enterprise?  
+JQuery soup  
+Client side only validation...
 
