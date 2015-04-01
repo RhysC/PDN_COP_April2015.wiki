@@ -2,5 +2,9 @@ Hiding intent by over coding
 - Service locator
 - overly layered design
 
+Making Maintenance too difficult
+- Testing at a class level instead of testing the functionality we want. Look at your test - do they mean anything? Test like Service layer calls the Business layer, BL calls the DAL are pointless. 
+
+
 (emotional) security by obscurity
-- making layers so you can test - tests should drive code, not the idea of testing
+- making layers so you can test - tests should drive code, not the idea of testing. 
