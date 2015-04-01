@@ -8,3 +8,5 @@ Making Maintenance too difficult
 
 (emotional) security by obscurity
 - making layers so you can test - tests should drive code, not the idea of testing. 
+
+Transaction boundaries - confusion around UoW, ORM Sessions/context and object life cycle
