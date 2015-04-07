@@ -10,7 +10,7 @@ Making Maintenance too difficult
 - making layers so you can test - tests should drive code, not the idea of testing. 
 
 Transaction boundaries 
-- confusion around Unit of Work (UoW), ORM Sessions/context, lazy evaluation and object life cycle.
+- confusion around Unit of Work (UoW), ORM Sessions/context, lazy evaluation and object life cycle. Throw closures in the mix and its a big ol' party!
 
 Parallel all the things
 - Often a symptom of "I think I'm smarter than I really am" and "premature optimisation" ( we should really define perf criteria, test, then improve if required)
