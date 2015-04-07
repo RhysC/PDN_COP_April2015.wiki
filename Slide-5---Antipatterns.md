@@ -14,3 +14,5 @@ Transaction boundaries
 
 Parallel all the things
 - Often a symptom of "I think I'm smarter than I really am" and "premature optimisation" ( we should really define perf criteria, test, then improve if required)
+
+![Im smart](http://cdn.meme.am/instances/400x/54913323.jpg)
