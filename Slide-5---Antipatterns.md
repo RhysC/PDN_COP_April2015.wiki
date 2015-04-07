@@ -8,11 +8,12 @@ Making Maintenance too difficult
 - Testing at a class level instead of testing the functionality we want. Look at your test - do they mean anything? Test like Service layer calls the Business layer, BL calls the DAL are pointless. 
 
 
-(emotional) security by obscurity
+(Emotional) Security by obscurity
 - making layers so you can test - tests should drive code, not the idea of testing. 
 
-Transaction boundaries 
+Boundaries lifecycle/transaction
 - confusion around Unit of Work (UoW), ORM Sessions/context, lazy evaluation and object life cycle. Throw closures in the mix and its a big ol' party!
+- zombie orm objects over the wire... and then reattaching * shakes head *
 
 Parallel all the things
 - Often a symptom of "I think I'm smarter than I really am" and "premature optimisation" ( we should really define perf criteria, test, then improve if required)
