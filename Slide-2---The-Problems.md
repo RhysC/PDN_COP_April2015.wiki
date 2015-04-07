@@ -4,3 +4,5 @@
 **You are solving the wrong problem**
 - the problem is not "we dont have enough code" or "how clever is Developer X?"
 - It's also not "our boss has too much money, let's spend it"
+
+![Make it raaaaaain!](http://core0.staticworld.net/images/article/2015/01/6_show-money-100563246-primary.idge.jpg)
