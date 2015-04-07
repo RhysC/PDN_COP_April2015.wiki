@@ -18,6 +18,7 @@ Parallel all the things
 - Often a symptom of "I think I'm smarter than I really am" and "premature optimisation" ( we should really define perf criteria, test, then improve if required)
 
 Build a Framework
-- yes, once in a blue moon there is a time to build a framework. But you should almost always EXTRACT a framework from existing code that is working well and you want to reproduce.
+- yes, once in a blue moon there is a time to build a framework. But you should almost always EXTRACT a framework from existing code that is working well and you want to reproduce.  
+
 ![clippy](http://www.globalnerdy.com/wordpress/wp-content/uploads/2008/12/yagni-development-assistant-3.gif)
 
