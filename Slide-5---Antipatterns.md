@@ -13,4 +13,4 @@ Transaction boundaries
 - confusion around Unit of Work (UoW), ORM Sessions/context, lazy evaluation and object life cycle.
 
 Parallel all the things
-- Often a symptom of "I think I'm smarter than I really am" and premature optimisation - (define perf criteria, test then improve if required)
+- Often a symptom of "I think I'm smarter than I really am" and "premature optimisation" ( we should really define perf criteria, test, then improve if required)
